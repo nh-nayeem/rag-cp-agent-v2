@@ -1,0 +1,47 @@
+rag-cp-agent-v2/
+│
+├── app/
+│   ├── __init__.py
+│   ├── config.py
+│   ├── server.py
+│   ├── llm.py
+│   ├── embedder.py
+│   ├── retriever.py
+│   ├── rag.py
+│   ├── prompts.py
+│   ├── utils.py
+│   └── logger.py
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── db/
+│
+├── models/
+│   ├── llm/
+│   └── embedding/
+│
+├── scripts/
+│   ├── ingest.py
+│   ├── build_db.py
+│   └── test_query.py
+│
+├── setup/
+│   ├── setup.sh
+│   ├── setup.ps1
+│   ├── download_models.py
+│   └── check_env.py
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── app/
+│   │   └── components/
+│   ├── package.json
+│   └── next.config.js
+│
+├── .env
+├── .gitignore
+├── requirements.txt
+├── README.md
+└── run.py

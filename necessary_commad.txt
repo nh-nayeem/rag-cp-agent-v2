@@ -1,0 +1,6 @@
+uvicorn app.server:app --reload
+.\venv\Scripts\activate
+
+python -m scripts.ingest
+python -m scripts.build_db
+python -m scripts.test_query

@@ -1,0 +1,8 @@
+sentence-transformers
+huggingface_hub
+numpy
+qdrant-client
+fastapi
+uvicorn
+pydantic
+requests
